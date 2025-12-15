@@ -1,0 +1,330 @@
+{
+  "name": "Noi Mode",
+  "version": "0.2.0",
+  "modes": [
+    {
+      "id": "noi@ai",
+      "parent": 0,
+      "dir": true,
+      "text": "AI"
+    },
+    {
+      "id": "noi@dev",
+      "parent": 0,
+      "dir": true,
+      "text": "Dev"
+    },
+    {
+      "id": "noi@community",
+      "parent": 0,
+      "dir": true,
+      "text": "Community"
+    },
+    {
+      "id": "noi@email",
+      "parent": 0,
+      "dir": true,
+      "text": "Email"
+    },
+    {
+      "id": "noi@video",
+      "parent": 0,
+      "dir": true,
+      "text": "Video"
+    },
+    {
+      "id": "noi@google",
+      "parent": 0,
+      "dir": true,
+      "text": "Google"
+    },
+    {
+      "id": "noi@misc",
+      "parent": 0,
+      "dir": true,
+      "text": "Misc"
+    },
+    {
+      "id": "noi@generalweb",
+      "parent": 0,
+      "dir": true,
+      "text": "General Web"
+    },
+        {
+      "id": "noi@design",
+      "parent": 0,
+      "dir": true,
+      "text": "Design"
+    },
+    {
+      "id": "noi:chatgpt",
+      "parent": "noi@ai",
+      "text": "ChatGPT",
+      "url": "https://chatgpt.com"
+    },
+    {
+      "id": "noi:claude",
+      "parent": "noi@ai",
+      "text": "Claude",
+      "url": "https://claude.ai"
+    },
+    {
+      "id": "noi:gemini",
+      "parent": "noi@ai",
+      "text": "Gemini",
+      "url": "https://gemini.google.com"
+    },
+    {
+      "id": "noi:grok",
+      "parent": "noi@ai",
+      "text": "Grok",
+      "url": "https://grok.com"
+    },
+    {
+      "id": "noi:deepseek",
+      "parent": "noi@ai",
+      "text": "DeepSeek",
+      "url": "https://chat.deepseek.com"
+    },
+    {
+      "id": "noi:githubcopilot",
+      "parent": "noi@ai",
+      "text": "GitHub Copilot",
+      "url": "https://github.com/copilot"
+    },
+    {
+      "id": "noi:sora",
+      "parent": "noi@ai",
+      "text": "Sora",
+      "url": "https://sora.com"
+    },
+    {
+      "id": "noi:poe",
+      "parent": "noi@ai",
+      "text": "Poe",
+      "url": "https://poe.com"
+    },
+    {
+      "id": "noi:perplexity",
+      "parent": "noi@ai",
+      "text": "Perplexity",
+      "url": "https://www.perplexity.ai"
+    },
+    {
+      "id": "noi:copilot",
+      "parent": "noi@ai",
+      "text": "Copilot",
+      "url": "https://copilot.microsoft.com"
+    },
+    {
+      "id": "noi:huggingchat",
+      "parent": "noi@ai",
+      "text": "HuggingChat",
+      "url": "https://huggingface.co/chat"
+    },
+    {
+      "id": "noi:qwen",
+      "parent": "noi@ai",
+      "text": "Qwen",
+      "url": "https://chat.qwen.ai"
+    },
+    {
+      "id": "noi:groq",
+      "parent": "noi@ai",
+      "text": "Groq",
+      "url": "https://chat.groq.com"
+    },
+    {
+      "id": "noi:lechatmistral",
+      "parent": "noi@ai",
+      "text": "Le Chat Mistral",
+      "url": "https://chat.mistral.ai/chat"
+    },
+    {
+      "id": "noi:pi",
+      "parent": "noi@ai",
+      "text": "Pi",
+      "url": "https://pi.ai/talk"
+    },
+    {
+      "id": "noi:notebooklm",
+      "parent": "noi@ai",
+      "text": "NotebookLM",
+      "url": "https://notebooklm.google.com"
+    },
+    {
+      "id": "noi:coze",
+      "parent": "noi@ai",
+      "text": "Coze",
+      "url": "https://www.coze.com/home"
+    },
+    {
+      "id": "noi:you",
+      "parent": "noi@ai",
+      "text": "YOU",
+      "url": "https://you.com"
+    },
+    {
+      "id": "noi:midjourney",
+      "parent": "noi@ai",
+      "text": "Midjourney",
+      "url": "https://www.midjourney.com"
+    },
+    {
+      "id": "noi:suno",
+      "parent": "noi@ai",
+      "text": "Suno AI",
+      "url": "https://suno.com"
+    },
+    {
+      "id": "noi:firebasestudio",
+      "parent": "noi@ai",
+      "text": "Firebase Studio",
+      "url": "https://firebase.google.com"
+    },
+    {
+      "id": "noi:boltnew",
+      "parent": "noi@ai",
+      "text": "Bolt.new",
+      "url": "https://bolt.new"
+    },
+    {
+      "id": "noi:emergentai",
+      "parent": "noi@ai",
+      "text": "Emergent AI",
+      "url": "https://www.emergent.io"
+    },
+    {
+      "id": "noi:github",
+      "parent": "noi@dev",
+      "text": "GitHub",
+      "url": "https://github.com"
+    },
+    {
+      "id": "noi:replit",
+      "parent": "noi@dev",
+      "text": "Replit",
+      "url": "https://replit.com"
+    },
+    {
+      "id": "noi:huggingface",
+      "parent": "noi@dev",
+      "text": "Hugging Face",
+      "url": "https://huggingface.co"
+    },
+    {
+      "id": "noi:vscode",
+      "parent": "noi@dev",
+      "text": "VS Code",
+      "url": "https://vscode.dev"
+    },
+    {
+      "id": "noi:projectidx",
+      "parent": "noi@dev",
+      "text": "Project IDX",
+      "url": "https://idx.google.com"
+    },
+    {
+      "id": "noi:x",
+      "parent": "noi@community",
+      "text": "X",
+      "url": "https://twitter.com"
+    },
+    {
+      "id": "noi:discord",
+      "parent": "noi@community",
+      "text": "Discord",
+      "url": "https://discord.com"
+    },
+    {
+      "id": "noi:hackernews",
+      "parent": "noi@community",
+      "text": "Hacker News",
+      "url": "https://news.ycombinator.com"
+    },
+    {
+      "id": "noi:reddit",
+      "parent": "noi@community",
+      "text": "Reddit",
+      "url": "https://reddit.com"
+    },
+    {
+      "id": "noi:figma",
+      "parent": "noi@design",
+      "text": "Figma",
+      "url": "https://www.figma.com"
+    },
+    {
+      "id": "noi:dribbble",
+      "parent": "noi@design",
+      "text": "Dribbble",
+      "url": "https://dribbble.com"
+    },
+    {
+      "id": "noi:gmail",
+      "parent": "noi@email",
+      "text": "Gmail",
+      "url": "https://mail.google.com"
+    },
+    {
+      "id": "noi:outlook",
+      "parent": "noi@email",
+      "text": "Outlook",
+      "url": "https://outlook.live.com"
+    },
+    {
+      "id": "noi:protonmail",
+      "parent": "noi@email",
+      "text": "Proton Mail",
+      "url": "https://mail.proton.me"
+    },
+    {
+      "id": "noi:googledrive",
+      "parent": "noi@google",
+      "text": "Google Drive",
+      "url": "https://drive.google.com"
+    },
+    {
+      "id": "noi:googledocs",
+      "parent": "noi@google",
+      "text": "Google Docs",
+      "url": "https://docs.google.com"
+    },
+    {
+      "id": "noi:todoist",
+      "parent": "noi@misc",
+      "text": "Todoist",
+      "url": "https://todoist.com"
+    },
+    {
+      "id": "noi:raindropio",
+      "parent": "noi@misc",
+      "text": "Raindrop.io",
+      "url": "https://raindrop.io"
+    },
+    {
+      "id": "noi:simplenote",
+      "parent": "noi@misc",
+      "text": "Simplenote",
+      "url": "https://simplenote.com"
+    },
+    {
+      "id": "noi:onehackus",
+      "parent": "noi@generalweb",
+      "text": "Onehack.us",
+      "url": "https://onehack.us"
+    },
+    {
+      "id": "noi:blackhatworldcom",
+      "parent": "noi@generalweb",
+      "text": "Blackhatworld.com",
+      "url": "https://blackhatworld.com"
+    },
+    {
+      "id": "noi:youtube",
+      "parent": "noi@video",
+      "text": "YouTube",
+      "url": "https://www.youtube.com"
+    }
+  ]
+}
